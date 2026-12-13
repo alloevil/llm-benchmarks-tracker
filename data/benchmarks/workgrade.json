@@ -1,0 +1,46 @@
+{
+  "id": "workgrade",
+  "name": "Workgrade",
+  "full_name": "Workgrade Wave 1 core business tasks",
+  "layer": "agent",
+  "released": "2026-12",
+  "maintainer": "Workgrade by Utlyze",
+  "description": "Tests whether an assistant can revise a decision as business records change. Twelve scenarios cover construction, finance, hospitality and operations. Exact checks on calculations, actions and final state combine with blind review. Acting without approval can zero a task. The reported score averages the four suites. Runs with and without the supplied tools are separate.",
+  "description_zh": "评估助手能否根据业务记录的变化调整决策。12 个场景涵盖建筑、财务、酒店服务和运营。评分结合计算结果、操作与最终状态的核验以及盲评。未经批准就执行操作可能导致该任务得零分。总分为四个测试套件的平均分，分别报告使用和不使用所提供工具的结果。",
+  "domains": [
+    "tool-use",
+    "instruction-following",
+    "reasoning"
+  ],
+  "metric": {
+    "name": "mean of four suite scores (0–100)",
+    "unit": "score",
+    "higher_is_better": true
+  },
+  "task_count": 12,
+  "splits": [
+    {
+      "name": "bare",
+      "task_count": 12,
+      "note": "Without the supplied tools."
+    },
+    {
+      "name": "equipped",
+      "task_count": 12,
+      "note": "With the supplied tools. Effort can differ between settings."
+    }
+  ],
+  "status": "saturating",
+  "contamination_risk": "medium",
+  "human_baseline": null,
+  "supersedes": null,
+  "superseded_by": null,
+  "links": {
+    "paper": null,
+    "website": "https://workgrade.org/",
+    "leaderboard": "https://workgrade.org/results/?study=core",
+    "dataset": "https://huggingface.co/datasets/Cryptojim/workgrade",
+    "code": "https://github.com/WorkgradeAI/workgrade-benchmarks"
+  },
+  "notes": "The count covers the 12 scenarios in the first core report. The development release contains 72 public cases out of 240 authored cases. The published set and measured subset have different scopes. Other studies use different units. Scores are points, not the fraction of jobs passed. Source table: https://github.com/WorkgradeAI/workgrade-benchmarks/blob/v1.0.0/REPORT.md"
+}

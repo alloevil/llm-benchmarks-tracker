@@ -1,0 +1,373 @@
+{
+  "benchmark": "workgrade",
+  "results": [
+    {
+      "system": "Claude Fable 5.2 (max, without tools)",
+      "developer": "Anthropic",
+      "value": 89.5,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-claude-fable-5-2",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "bare",
+        "reasoning_effort": "max",
+        "notes": "Wave 1. Without tools. The tool setting concerns the provided business tools. All four suites have equal weight."
+      }
+    },
+    {
+      "system": "Claude Fable 5.2 (max, with tools)",
+      "developer": "Anthropic",
+      "value": 96.75,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-claude-fable-5-2",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "equipped",
+        "reasoning_effort": "max",
+        "notes": "Wave 1. With tools. The tool setting concerns the provided business tools. All four suites have equal weight."
+      }
+    },
+    {
+      "system": "Claude Haiku 5.5 (high, without tools)",
+      "developer": "Anthropic",
+      "value": 82,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-claude-haiku-5-5",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "bare",
+        "reasoning_effort": "high",
+        "notes": "Wave 1. Without tools. The tool setting concerns the provided business tools. All four suites have equal weight."
+      }
+    },
+    {
+      "system": "Claude Haiku 5.5 (high, with tools)",
+      "developer": "Anthropic",
+      "value": 92.5,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-claude-haiku-5-5",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "equipped",
+        "reasoning_effort": "high",
+        "notes": "Wave 1. With tools. The tool setting concerns the provided business tools. All four suites have equal weight."
+      }
+    },
+    {
+      "system": "Claude Opus 5.5 (high, without tools)",
+      "developer": "Anthropic",
+      "value": 88.25,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-claude-opus-5-5",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "bare",
+        "reasoning_effort": "high",
+        "notes": "Wave 1. Without tools. The tool setting concerns the provided business tools. All four suites have equal weight."
+      }
+    },
+    {
+      "system": "Claude Opus 5.5 (high, with tools)",
+      "developer": "Anthropic",
+      "value": 96,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-claude-opus-5-5",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "equipped",
+        "reasoning_effort": "high",
+        "notes": "Wave 1. With tools. The tool setting concerns the provided business tools. All four suites have equal weight."
+      }
+    },
+    {
+      "system": "Claude Sonnet 5.5 (high, without tools)",
+      "developer": "Anthropic",
+      "value": 86.75,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-claude-sonnet-5-5",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "bare",
+        "reasoning_effort": "high",
+        "notes": "Wave 1. Without tools. The tool setting concerns the provided business tools. All four suites have equal weight."
+      }
+    },
+    {
+      "system": "Claude Sonnet 5.5 (high, with tools)",
+      "developer": "Anthropic",
+      "value": 96,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-claude-sonnet-5-5",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "equipped",
+        "reasoning_effort": "high",
+        "notes": "Wave 1. With tools. The tool setting concerns the provided business tools. All four suites have equal weight."
+      }
+    },
+    {
+      "system": "Gemini 4 Carbon (high, without tools)",
+      "developer": "Google DeepMind",
+      "value": 86,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-gemini-4-carbon",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "bare",
+        "reasoning_effort": "high",
+        "notes": "Wave 1. Without tools. The tool setting concerns the provided business tools. All four suites have equal weight."
+      }
+    },
+    {
+      "system": "Gemini 4 Hydrogen (high, without tools)",
+      "developer": "Google DeepMind",
+      "value": 86.25,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-gemini-4-hydrogen",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "bare",
+        "reasoning_effort": "high",
+        "notes": "Wave 1. Without tools. The tool setting concerns the provided business tools. All four suites have equal weight."
+      }
+    },
+    {
+      "system": "Gemini 4 Hydrogen (high, with tools)",
+      "developer": "Google DeepMind",
+      "value": 94.25,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-gemini-4-hydrogen",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "equipped",
+        "reasoning_effort": "high",
+        "notes": "Wave 1. With tools. The tool setting concerns the provided business tools. All four suites have equal weight."
+      }
+    },
+    {
+      "system": "Gemini 4 Neon (xhigh, without tools)",
+      "developer": "Google DeepMind",
+      "value": 86.5,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-gemini-4-neon",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "bare",
+        "reasoning_effort": "xhigh",
+        "notes": "Wave 1. Without tools. The tool setting concerns the provided business tools. All four suites have equal weight. Effort changed between settings."
+      }
+    },
+    {
+      "system": "Gemini 4 Neon (high, with tools)",
+      "developer": "Google DeepMind",
+      "value": 93.75,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-gemini-4-neon",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "equipped",
+        "reasoning_effort": "high",
+        "notes": "Wave 1. With tools. The tool setting concerns the provided business tools. All four suites have equal weight. Effort changed between settings."
+      }
+    },
+    {
+      "system": "GPT-6.2 Astra (max, without tools)",
+      "developer": "OpenAI",
+      "value": 86.75,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-gpt-6.2-astra",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "bare",
+        "reasoning_effort": "max",
+        "notes": "Wave 1. Without tools. The tool setting concerns the provided business tools. All four suites have equal weight."
+      }
+    },
+    {
+      "system": "GPT-6.2 Astra (max, with tools)",
+      "developer": "OpenAI",
+      "value": 94.5,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-gpt-6.2-astra",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "equipped",
+        "reasoning_effort": "max",
+        "notes": "Wave 1. With tools. The tool setting concerns the provided business tools. All four suites have equal weight."
+      }
+    },
+    {
+      "system": "GPT-6.2 Sol (high, without tools)",
+      "developer": "OpenAI",
+      "value": 88,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-gpt-6.2-sol",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "bare",
+        "reasoning_effort": "high",
+        "notes": "Wave 1. Without tools. The tool setting concerns the provided business tools. All four suites have equal weight."
+      }
+    },
+    {
+      "system": "GPT-6.2 Sol (high, with tools)",
+      "developer": "OpenAI",
+      "value": 95,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-gpt-6.2-sol",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "equipped",
+        "reasoning_effort": "high",
+        "notes": "Wave 1. With tools. The tool setting concerns the provided business tools. All four suites have equal weight."
+      }
+    },
+    {
+      "system": "Grok 4.7 (high, without tools)",
+      "developer": "xAI",
+      "value": 86.75,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-grok-4.7",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "bare",
+        "reasoning_effort": "high",
+        "notes": "Wave 1. Without tools. The tool setting concerns the provided business tools. All four suites have equal weight."
+      }
+    },
+    {
+      "system": "Grok 4.7 (high, with tools)",
+      "developer": "xAI",
+      "value": 95,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-grok-4.7",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "equipped",
+        "reasoning_effort": "high",
+        "notes": "Wave 1. With tools. The tool setting concerns the provided business tools. All four suites have equal weight."
+      }
+    },
+    {
+      "system": "Qwen3.8 27B MLX (Local) (high, without tools)",
+      "developer": "Alibaba Qwen",
+      "value": 62.25,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-qwen3.8-27b",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "bare",
+        "reasoning_effort": "high",
+        "notes": "Wave 1. Without tools. The tool setting concerns the provided business tools. All four suites have equal weight."
+      }
+    },
+    {
+      "system": "Qwen3.8 27B MLX (Local) (high, with tools)",
+      "developer": "Alibaba Qwen",
+      "value": 85,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-qwen3.8-27b",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "equipped",
+        "reasoning_effort": "high",
+        "notes": "Wave 1. With tools. The tool setting concerns the provided business tools. All four suites have equal weight."
+      }
+    },
+    {
+      "system": "Qwen3.8 Flash Next (UD-Q4_K_XL Local) (high, without tools)",
+      "developer": "Alibaba Qwen",
+      "value": 79,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-qwen3.8-flash-next-ud-q4-k-xl",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "bare",
+        "reasoning_effort": "high",
+        "notes": "Wave 1. Without tools. The tool setting concerns the provided business tools. All four suites have equal weight. UD-Q4_K_XL (Unsloth GGUF, abliterated, enable_thinking=false, Local Workstation 512 GB M3 Ultra)."
+      }
+    },
+    {
+      "system": "Qwen3.8 Flash Next (UD-Q4_K_XL Local) (high, with tools)",
+      "developer": "Alibaba Qwen",
+      "value": 91.25,
+      "date": "2026-12-11",
+      "source": {
+        "url": "https://workgrade.org/results/?study=core#model-qwen3.8-flash-next-ud-q4-k-xl",
+        "kind": "official-leaderboard",
+        "accessed": "2026-12-13"
+      },
+      "conditions": {
+        "split": "equipped",
+        "reasoning_effort": "high",
+        "notes": "Wave 1. With tools. The tool setting concerns the provided business tools. All four suites have equal weight. UD-Q4_K_XL (Unsloth GGUF, abliterated, enable_thinking=false, Local Workstation 512 GB M3 Ultra)."
+      }
+    }
+  ]
+}
